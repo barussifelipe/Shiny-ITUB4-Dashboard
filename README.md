@@ -41,6 +41,20 @@ Key components of the file include:
         
     *   An interactive data table (using the DT package) displaying the financial numbers with conditional formatting (green for positive, red for negative).
         
+<img width="1280" height="686" alt="image" src="https://github.com/user-attachments/assets/a7c5b934-1231-4d99-ba94-6ce3210e4f4e" /><br>
+<em>1. Indicators and metrics of the analyzed company</em>
+
+<img width="1280" height="687" alt="image" src="https://github.com/user-attachments/assets/d30aa857-ce6e-4142-bb77-bf9e62d42280" /><br>
+<em>2. Net Profit, Net Revenue and EBIT per quarter and their visualizations.</em>
+
+<img width="1280" height="691" alt="image" src="https://github.com/user-attachments/assets/f83f97e5-216a-4d55-a861-3f4311f0c95b" /><br>
+<em>3. P&L Statement in a CSV dynamic table</em> 
+
+<img width="1280" height="373" alt="image" src="https://github.com/user-attachments/assets/1785a9bb-7d72-4ad5-8b65-c8cd839ad432" /><br>
+<em>4. P&L Statement with Net Profit, Net Revenue and EBIT evolution per quarter.</em>
+
+
+
 
 4\. Further Work
 ----------------
