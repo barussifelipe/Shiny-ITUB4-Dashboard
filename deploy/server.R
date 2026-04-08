@@ -3,6 +3,7 @@ server = function(input, output) {
   data = get("client_data", envir = .GlobalEnv)
   
   
+  
   output$variacaocaixa <- renderValueBox({
     # Ensure inputs are available
     req(input$ano_picker, input$trimestre_picker)
@@ -426,7 +427,7 @@ server = function(input, output) {
       ) +
       scale_fill_manual(
         values = c("Receita" = "blue", "EBIT" = "orange", "Lucro" = "green"),
-        labels = c("Receita Líquida", "EBIT", "Lucro Líquido")
+        labels = c("Receita" = "Receita Líquida", "EBIT" = "EBIT", "Lucro" = "Lucro Líquido")
       ) +
       scale_y_continuous(expand = expansion(mult = c(0, 0.1))) + # Add space for labels
       theme(
